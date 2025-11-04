@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --bg: #F5F5F0;
+  --gold: #C8A165;
+  --beige: #E8E0D4;
+  --muted: #6B6B6B;
+}
+
+html,body,#root{
+  height:100%;
+}
+
+body{
+  background: var(--bg);
+  font-family: 'Lora', serif;
+  color: #222;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* Container tuned for magazine layout */
+.container-luxe{
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem;
+}
+
+/* Elegant card used across the site */
+.card-luxe{
+  background: white;
+  border-radius: 1rem;
+  box-shadow: 0 8px 30px rgba(15, 15, 15, 0.06);
+  border: 1px solid rgba(0,0,0,0.03);
+}
+
+/* subtle link style */
+a.link-gold{
+  color: var(--gold);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(200,161,101,0.15);
+  transition: all .15s ease;
+}
+a.link-gold:hover{ color: #a87f45; transform: translateY(-1px) }
+
+/* utility for section headings */
+.section-title{
+  font-family: 'Playfair Display', serif;
+  color: #222;
+}
+
+/* badges */
+.badge-trend{ padding: .25rem .5rem; border-radius: .5rem; font-weight:600; font-size:.875rem }
+
+/* responsive image helper */
+.img-cover{ width:100%; height:100%; object-fit:cover; display:block }
+
+/* small refinements for inputs */
+.input-luxe{ padding:.6rem .75rem; border:1px solid rgba(0,0,0,0.08); border-radius:.5rem }
+
+/* pickup some Tailwind limitations with a larger radius name */
+.rounded-2xl{ border-radius:1rem }
+
+/* helper for subtle separators */
+.sep { height:1px; background: rgba(0,0,0,0.04); margin:1.25rem 0 }
